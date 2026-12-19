@@ -83,7 +83,7 @@ xbps-install -y noto-fonts-ttf gtk-layer-shell
 xbps-install -y geany gftp ffmpeg mtpaint
 xbps-install -y octoxbps guvcview putty epdfview
 xbps-install -y e2fsprogs yelp gparted viewnior pfetch
-xbps-install -y dosfstools mtools galculator
+xbps-install -y dosfstools mtools galculator lxterminal
 xbps-install -y squashfs-tools wget leafpad xorriso
 xbps-install -y btop gpick gcolor2 gufw mpv htop
 xbps-install -y brightnessctl gettext cups
