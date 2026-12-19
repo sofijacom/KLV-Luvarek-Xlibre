@@ -23,7 +23,7 @@ echo "Got the keys....."
 ## --- STAGE 1: Repositories and Base System ---
 xbps-install -y base-minimal ncurses-base bash eudev
 xbps-install -y file mc xterm xauth dbus-glib kmod
-xbps-install -y shadow dhcpcd wpa_supplicant
+xbps-install -y shadow dhcpcd wpa_supplicant sct
 xbps-install -y ntfs-3g zstd xz zip unzip p7zip rsync
 xbps-install -y binutils xz device-mapper dhclient dracut-network openresolv
 xbps-install -y openssl dialog sed elogind polkit xbps
