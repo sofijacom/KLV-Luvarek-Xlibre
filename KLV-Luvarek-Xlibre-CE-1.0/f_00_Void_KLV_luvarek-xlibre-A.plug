@@ -1,7 +1,7 @@
 # f_00_Void_KLV_luvarek-xlibre-A.plug
 # version="1.0"; revision="stable"
 # Kennel Linux Void with LUVAREK desktop (Essora Project) and Xlibre
-# Copyright: Sofiya • Kennel Linux team; License: MIT
+# Copyright: Sofiya•Kennel Linux team; License: MIT
 
 # build this via terminal commands:build_firstrib_rootfs.sh
 # ./build_firstrib_rootfs.sh void default amd64 f_00_Void_KLV_luvarek-xlibre-A.plug
@@ -67,7 +67,7 @@ printf "spot\nspot\n" | passwd spot >/dev/null 2>&1
 # luvarek-desktop, luvarek-artwork, luvarek-theme-creator are installed in STAGE 7
 # from local .xbps files. Qt6 runtime is listed explicitly (xbps would pull it
 # in via shlibs anyway).
-xbps-install -y qt6-base qt6-svg qt6-multimedia Rox-Filer2-QT YRadio-Qt termv-gui
+xbps-install -y qt6-base qt6-svg qt6-multimedia Rox-Filer2-QT YRadio-Qt termv-gui gtk3dialog
 
 # Recommends of the luvarek-desktop package
 xbps-install -y picom xsettingsd xss-lock i3lock upower
@@ -214,6 +214,38 @@ EOF
 
 chmod +x /usr/local/bin/start-up
 
+# Startup *.desktop
+#
+mkdir -p /home/spot/.config/autostart
+cat > /home/spot/.config/autostart/start-up.desktop <<'EOF'
+[Desktop Entry]
+Type=Application
+Name=start-up
+Comment=start-scripts
+Exec=/usr/local/bin/start-up
+X-GNOME-Autostart-enabled=true
+NoDisplay=false
+Hidden=false
+X-GNOME-Autostart-Delay=0
+EOF
+
+chmod 644 /home/spot/.config/autostart/start-up.desktop
+
+mkdir -p /root/.config/autostart
+cat > /root/.config/autostart/start-up.desktop <<'EOF'
+[Desktop Entry]
+Type=Application
+Name=start-up
+Comment=start-scripts
+Exec=/usr/local/bin/start-up
+X-GNOME-Autostart-enabled=true
+NoDisplay=false
+Hidden=false
+X-GNOME-Autostart-Delay=0
+EOF
+
+chmod 644 /root/.config/autostart/start-up.desktop
+
 # .Xresources for xterm
 cat <<'XRESOURCES' > /root/.Xresources
 XTerm*faceName: Monospace; Xft*antialias: true; XTerm*faceSize: 9; XTerm.vt100.geometry: 95x25
@@ -274,6 +306,7 @@ wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/sysinf
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/tool-apps-3.0_1.noarch.xbps
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/packit-1.25_1.noarch.xbps
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/uextract-4.18_1.x86_64.xbps
+wget -c https://github.com/sofijacom/xbps_packages/raw/refs/heads/main/dcontrol-2.0_1.x86_64.xbps
 
 wget -c https://github.com/sofijacom/xbps_packages/raw/refs/heads/main/LUVAREK-Desktop/luvarek-theme-creator-1.0.0_1.x86_64.xbps
 wget -c https://github.com/sofijacom/xbps_packages/raw/refs/heads/main/LUVAREK-Desktop/luvarek-artwork-0.1.4_1.x86_64.xbps
@@ -341,6 +374,9 @@ xbps-install -y --repository=Build/ packit-1.25_1
 
 # Install UExtract
 xbps-install -y --repository=Build/ uextract-4.18_1
+
+# dcontrol
+xbps-install -y --repository=Build/ dcontrol-2.0_1
 
 #### Install LUVAREK ####
 # Order matters: the file manager and artwork first, then the desktop.
