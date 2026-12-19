@@ -132,9 +132,9 @@ cp /usr/share/applications/pipewire.desktop /etc/xdg/autostart/
 # cp /usr/share/applications/pipewire-pulse.desktop /etc/xdg/autostart/
 
 # Wireplumber (session manager) must also be autostarted
-#if [ -f /usr/share/applications/wireplumber.desktop ]; then
+# if [ -f /usr/share/applications/wireplumber.desktop ]; then
 # cp /usr/share/applications/wireplumber.desktop /etc/xdg/autostart/
-#fi
+# fi
 
 mkdir -p /etc/pipewire/pipewire.conf.d
 ln -s /usr/share/examples/wireplumber/10-wireplumber.conf /etc/pipewire/pipewire.conf.d/
@@ -292,7 +292,7 @@ wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/mime-a
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/xbps-tools-1.0_3.noarch.xbps
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/howbig-1.0_1.noarch.xbps
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/tzupdate2-2.0_2.noarch.xbps
-wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/SFS-Load-2.0_1.noarch.xbps
+# wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/SFS-Load-2.0_1.noarch.xbps
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/tas-2.0_1.noarch.xbps
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/gettext-xdeb-2.0_1.noarch.xbps
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/run-as-users-1.5_1.noarch.xbps
@@ -337,7 +337,7 @@ xbps-install -y --repository=Build/ xbps-tools-1.0_3
 xbps-install -y --repository=Build/ tzupdate2-2.0_2
 
 # Install SFS-Load
-xbps-install -y --repository=Build/ SFS-Load-2.0_1
+# xbps-install -y --repository=Build/ SFS-Load-2.0_1
 
 # Install tas
 xbps-install -y --repository=Build/ tas-2.0_1
