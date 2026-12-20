@@ -8,6 +8,7 @@
 
 <img width="850" height="478" alt="748232046-9fd1e413-b61e-4434-8836-817c2b94efa3" src="https://github.com/user-attachments/assets/f619726d-88d1-45d8-9953-594888128b63" />
 
-## Author LUVAREK-Desktop
+
+### Author: LUVAREK-Desktop
 
 _josejp2424_ ► [josejp2424](https://github.com/josejp2424)
