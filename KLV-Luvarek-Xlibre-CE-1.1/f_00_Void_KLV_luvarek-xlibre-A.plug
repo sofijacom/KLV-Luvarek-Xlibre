@@ -1,7 +1,7 @@
 # f_00_Void_KLV_luvarek-xlibre-A.plug
-# version="1.0"; revision="stable"
+# version="1.1"; revision="stable"
 # Kennel Linux Void with LUVAREK desktop (Essora Project) and Xlibre
-# Copyright: Sofiya•Kennel Linux team; License: MIT
+# Copyright: Sofiya • Kennel Linux team; License: MIT
 
 # build this via terminal commands:build_firstrib_rootfs.sh
 # ./build_firstrib_rootfs.sh void default amd64 f_00_Void_KLV_luvarek-xlibre-A.plug
@@ -70,8 +70,8 @@ printf "spot\nspot\n" | passwd spot >/dev/null 2>&1
 xbps-install -y qt6-base qt6-svg qt6-multimedia Rox-Filer2-QT YRadio-Qt termv-gui gtk3dialog
 xbps-install -y luvarek-theme-creator luvarek-artwork luvarek-essora-theme luvarek-desktop
 
-# Recommends of the luvarek-desktop package
-xbps-install -y picom xsettingsd xss-lock i3lock upower
+# Recommends of the luvarek-desktop package / picom
+xbps-install -y xsettingsd xss-lock i3lock upower
 xbps-install -y papirus-icon-theme librsvg ca-certificates
 
 ## Install packages
