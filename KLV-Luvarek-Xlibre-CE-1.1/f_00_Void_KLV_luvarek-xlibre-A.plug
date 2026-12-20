@@ -75,7 +75,7 @@ xbps-install -y picom xsettingsd xss-lock i3lock upower
 xbps-install -y papirus-icon-theme librsvg ca-certificates
 
 ## Install packages
-xbps-install -y yad udisks2
+xbps-install -y yad udisks2 lxterminal
 xbps-install -y acpi lua fox xdotool lm_sensors
 xbps-install -y noto-fonts-ttf gtk-layer-shell
 
