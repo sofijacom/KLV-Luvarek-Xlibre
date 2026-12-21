@@ -389,7 +389,7 @@ xbps-install -y --repository=Build/ uextract-4.18_1
 # dcontrol
 xbps-install -y --repository=Build/ dcontrol-2.0_1
 
-# Wallpapers for ROX-Filer2-Qt and LightDM
+# Wallpapers for the desktop and LightDM
 xbps-install -y tar xz
 mkdir -p /usr/share/backgrounds
 wget -O /root/Build/wallpapers_for_plugin.tar.xz https://github.com/sofijacom/KLV-Luvarek-Xlibre/raw/refs/heads/main/wallpapers_for_plugin.tar.xz
