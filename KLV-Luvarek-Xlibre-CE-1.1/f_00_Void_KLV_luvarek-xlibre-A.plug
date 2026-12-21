@@ -389,6 +389,13 @@ xbps-install -y --repository=Build/ uextract-4.18_1
 # dcontrol
 xbps-install -y --repository=Build/ dcontrol-2.0_1
 
+# Wallpapers for ROX-Filer2-Qt and LightDM
+xbps-install -y tar xz
+mkdir -p /usr/share/backgrounds
+wget -O /root/Build/wallpapers_for_plugin.tar.xz https://github.com/sofijacom/KLV-Luvarek-Xlibre/raw/refs/heads/main/wallpapers_for_plugin.tar.xz
+tar -xJf /root/Build/wallpapers_for_plugin.tar.xz -C /usr/share/backgrounds
+chmod 644 /usr/share/backgrounds/*
+
 #### Install LUVAREK ####
 # Order matters: the file manager and artwork first, then the desktop.
 # xbps-install -y --repository=Build/ luvarek-theme-creator-1.0.0_1
