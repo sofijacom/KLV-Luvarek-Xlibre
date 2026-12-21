@@ -15,4 +15,4 @@ _Void Linux distribution_
   
 ### Author: LUVAREK-Desktop
 
-_josejp2424_ ► [josejp2424](https://github.com/josejp2424)
+_josejp2424_ ► [project website](https://github.com/josejp2424)
