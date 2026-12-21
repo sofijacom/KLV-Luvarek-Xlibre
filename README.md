@@ -13,9 +13,9 @@ _Void Linux distribution_
   <img width="888" height="40" alt="split" src="https://github.com/sofijacom/sofijacom/blob/main/icons_line/split.png" />
 <a/>
   
-### Author: LUVAREK-Desktop
+#### Author: LUVAREK-Desktop
 
 _josejp2424_ ► [project website](https://github.com/josejp2424)
 
-### Assembly and packaging
+#### Assembly and packaging
 _Sofiya_  ► [website](https://github.com/sofijacom)
