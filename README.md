@@ -9,7 +9,10 @@ _Void Linux distribution_
 
 <img width="850" height="478" alt="748232046-9fd1e413-b61e-4434-8836-817c2b94efa3" src="https://github.com/user-attachments/assets/f619726d-88d1-45d8-9953-594888128b63" />
 
-
+<a href="https://github.com/sofijacom">
+  <img width="888" height="40" alt="split" src="https://github.com/sofijacom/sofijacom/blob/main/icons_line/split.png" />
+<a/>
+  
 ### Author: LUVAREK-Desktop
 
 _josejp2424_ ► [josejp2424](https://github.com/josejp2424)
