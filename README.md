@@ -1,4 +1,5 @@
 # KLV-Luvarek-Xlibre
+_Void Linux platform_
 
 <img width="850" height="478" alt="Screenshot 2026-12-20 19-15-12" src="https://github.com/user-attachments/assets/7bee6cf0-a8db-4dc6-93e2-917709cd973d" />
 
