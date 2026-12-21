@@ -200,11 +200,19 @@ NoDisplay=true
 Name=poorercputemp
 Exec=sudo poorercputemp
 EOF
+
+  # ROX-Filer2-Qt: desktop wallpaper
+  mkdir -p "$home_dir/.config/ROX-Filer2"
+  cat <<'EOF' > "$home_dir/.config/ROX-Filer2/rox-filer2-qt.conf"
+[desktop-shell]
+wallpaper=/usr/share/backgrounds/luvarek-essora.jpg
+wallpaperMode=fill
+EOF
 done
 
 # Add ~/Startup directory
 #
-mkdir -p "$home_dir/Startup"
+# mkdir -p "$home_dir/Startup"
 cat <<'EOF' >> /usr/local/bin/start-up
 #!/bin/bash
 sleep 5
