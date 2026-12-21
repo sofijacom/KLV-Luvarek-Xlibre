@@ -3,6 +3,8 @@ _Void Linux distribution_
 
 <img width="850" height="478" alt="img" src="img/3.png" />
 
+<img width="850" height="478" alt="img" src="img/5.jpg" />
+
 <img width="850" height="478" alt="img" src="img/4.jpg" />
 
 <img width="850" height="478" alt="img" src="img/2.png" />
