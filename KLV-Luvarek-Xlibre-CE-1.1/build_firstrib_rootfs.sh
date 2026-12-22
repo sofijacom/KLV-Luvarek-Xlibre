@@ -132,7 +132,7 @@ _void_repo_mirrors (){
 		# i.e. If firstrib.repo exists then source it to change build repo from above default
 		# For example, for "us" repo, firstrib.repo text file should just contain the single commandline
 		#     repo="https://alpha.us.repo.voidlinux.org"
-                #     repo="https://alpha.de.repo.voidlinux.org"
+        #     repo="https://alpha.de.repo.voidlinux.org"
 	elif [ "$distro" = "vnopm" ];then
 		repo="https://repo-default.voidlinux.org" 
 	else
