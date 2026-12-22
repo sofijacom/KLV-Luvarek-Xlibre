@@ -71,7 +71,7 @@ xbps-install -y qt6-base qt6-svg qt6-multimedia Rox-Filer2-QT YRadio-Qt termv-gu
 xbps-install -y luvarek-theme-creator luvarek-artwork luvarek-essora-theme luvarek-desktop
 
 # Recommends of the luvarek-desktop package
-xbps-install -y picom xsettingsd xss-lock i3lock upower
+xbps-install -y xsettingsd xss-lock i3lock upower
 xbps-install -y papirus-icon-theme librsvg ca-certificates
 
 ## Install packages
