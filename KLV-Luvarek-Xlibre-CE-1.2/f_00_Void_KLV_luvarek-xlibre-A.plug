@@ -73,6 +73,7 @@ xbps-install -y luvarek-theme-creator luvarek-artwork luvarek-essora-theme luvar
 # Recommends of the luvarek-desktop package
 xbps-install -y xsettingsd xss-lock i3lock upower
 xbps-install -y papirus-icon-theme librsvg ca-certificates
+xbps-install -y noto-fonts-emoji cantarell-fonts
 
 ## Install packages
 xbps-install -y yad udisks2 lxterminal
