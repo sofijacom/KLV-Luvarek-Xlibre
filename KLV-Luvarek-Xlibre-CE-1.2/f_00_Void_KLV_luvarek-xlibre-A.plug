@@ -68,7 +68,7 @@ printf "spot\nspot\n" | passwd spot >/dev/null 2>&1
 # from local .xbps files. Qt6 runtime is listed explicitly (xbps would pull it
 # in via shlibs anyway).
 xbps-install -y qt6-base qt6-svg qt6-multimedia Rox-Filer2-QT YRadio-Qt termv-gui gtk3dialog osmo conky-manager3
-xbps-install -y luvarek-theme-creator luvarek-artwork luvarek-essora-theme luvarek-desktop
+xbps-install -y luvarek-theme-creator luvarek-artwork luvarek-essora-theme luvarek-theme-collection luvarek-desktop
 
 # Recommends of the luvarek-desktop package
 xbps-install -y xsettingsd xss-lock i3lock upower
