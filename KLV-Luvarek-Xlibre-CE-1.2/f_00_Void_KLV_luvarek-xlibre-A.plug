@@ -128,7 +128,7 @@ indicators=~host;~spacer;~clock;~spacer;~session;~language;~a11y;~power
 EOF
 
 ## --- STAGE 4: Audio (PipeWire) ---
-xbps-install -y pipewire wireplumber alsa-utils alsa-pipewire pulseaudio-utils bluez bluez-obex bluez-deprecated libspa-bluetooth
+xbps-install -y pipewire wireplumber alsa-utils alsa-pipewire pulseaudio-utils bluez bluez-alsa blueman bluez-obex bluez-deprecated libspa-bluetooth
 
 # --- Autostart via XDG (LUVAREK supports XDG autostart) ---
 # Copy the global .desktop files to the autostart directory
