@@ -8,7 +8,7 @@ _Void Linux distribution_
 <img width="850" height="478" alt="img" src="img/4.jpg" />
 
 <details>
-<summary><b>🦋 Image</b></summary>
+<summary><b>🦋 Collection of themes</b></summary>
 
 <img width="850" height="478" alt="img" src="img/1-1.png" />
 
