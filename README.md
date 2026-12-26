@@ -42,5 +42,5 @@ _Void Linux distribution_
 
 _josejp2424_ ► [project website](https://github.com/josejp2424)
 
-#### Assembly and packaging
+#### Building and packaging XBPS packages and ISO
 _Sofiya_  ► [website](https://github.com/sofijacom)
