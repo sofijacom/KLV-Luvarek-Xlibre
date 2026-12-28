@@ -69,7 +69,7 @@ printf "spot\nspot\n" | passwd spot >/dev/null 2>&1
 # from local .xbps files. Qt6 runtime is listed explicitly (xbps would pull it
 # in via shlibs anyway).
 xbps-install -y qt6-base qt6-svg qt6-multimedia Rox-Filer2-QT YRadio-Qt termv-gui gtk3dialog osmo conky-manager3
-xbps-install -y luvarek-theme-creator luvarek-artwork luvarek-essora-theme luvarek-theme-collection luvarek-desktop
+xbps-install -y luvarek-terminal luvarek-theme-creator luvarek-artwork luvarek-essora-theme luvarek-theme-collection luvarek-desktop
 
 # Recommends of the luvarek-desktop package
 xbps-install -y xsettingsd xss-lock i3lock upower
@@ -77,7 +77,7 @@ xbps-install -y papirus-icon-theme librsvg ca-certificates
 xbps-install -y noto-fonts-emoji cantarell-fonts
 
 ## Install packages
-xbps-install -y yad udisks2 luvarek-terminal
+xbps-install -y yad udisks2
 xbps-install -y acpi lua fox xdotool lm_sensors
 xbps-install -y noto-fonts-ttf gtk-layer-shell
 
@@ -85,7 +85,7 @@ xbps-install -y noto-fonts-ttf gtk-layer-shell
 #
 xbps-install -y geany gftp ffmpeg mtpaint
 xbps-install -y octoxbps guvcview putty epdfview
-xbps-install -y e2fsprogs yelp gparted viewnior pfetch
+xbps-install -y e2fsprogs yelp gparted viewnior
 xbps-install -y dosfstools mtools galculator
 xbps-install -y squashfs-tools wget leafpad xorriso
 xbps-install -y btop gpick gcolor2 gufw mpv htop
