@@ -317,6 +317,7 @@ wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/packit
 wget -c https://github.com/techrockedge/xbps_packages/raw/refs/heads/main/uextract-4.18_1.x86_64.xbps
 wget -c https://github.com/sofijacom/xbps_packages/raw/refs/heads/main/dcontrol-2.0_1.x86_64.xbps
 wget -c https://github.com/sofijacom/xbps_packages/raw/refs/heads/main/Octoxbps-cleaner-cache-1.1.2_1.noarch.xbps
+wget -c https://github.com/sofijacom/xbps_packages/raw/refs/heads/main/ttf-hack-nerd-3.3_1.noarch.xbps
 
 #### Install KLV custom packages ####
 
@@ -374,6 +375,9 @@ xbps-install -y --repository=Build/ dcontrol-2.0_1
 
 # Octoxbps-cleaner-cache
 xbps-install -y --repository=Build/ Octoxbps-cleaner-cache-1.1.2_1
+
+# xbps ttf-hack-nerd
+xbps-install -y --repository=Build/ ttf-hack-nerd-3.3_1
 
 # Wallpapers for the desktop and LightDM
 xbps-install -y tar xz
