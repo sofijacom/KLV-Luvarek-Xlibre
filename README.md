@@ -40,7 +40,7 @@ _Void Linux distribution_
   
 #### Author: LUVAREK-Desktop
 
-_josejp2424_ ► [project website](https://github.com/josejp2424)
+_josejp2424_ ► [project website](https://github.com/josejp2424/luvarek-desktop)
 
 #### Building and packaging XBPS packages and ISO images
 _Sofiya_  ► [website](https://github.com/sofijacom)
